@@ -1,12 +1,27 @@
-# React + Vite
+# ✅ React To-Do List App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive **To-Do List Application** built with **React.js**.  
+This app allows users to **add, edit, complete, and delete tasks**, helping them stay organized and productive.  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- ➕ **Add new tasks** easily.  
+- ✏️ **Edit existing tasks** inline.  
+- ✅ **Mark tasks as completed** with a strike-through.  
+- 🗑️ **Delete tasks** from the list.  
+- 💾 **LocalStorage support** – tasks persist after page reload.  
+- 📱 **Responsive UI** for mobile and desktop.  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+- **Frontend:** React.js, JavaScript (ES6+), HTML5, CSS3  
+- **State Management:** React Hooks (useState, useEffect)  
+- **Storage:** LocalStorage (for persistence)  
+- **Styling:** Tailwind CSS / Plain CSS (based on implementation)  
+
+---
+
+## 📂 vercel link
+https://itask-ashy.vercel.app/
